@@ -8,8 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--surface:#131a2e;--text:#e8ecf8;--muted:#9aa6c4;--accent:#4f8cff;--accent2:#22d3ee;--border:#232c47;--radius:16px}
-@media (prefers-color-scheme:light){:root{--bg:#f5f7fc;--surface:#fff;--text:#12182b;--muted:#5a6685;--border:#dfe5f2}}
+:root{--bg:#1b2032;--surface:#252d46;--text:#f0f3fb;--muted:#b4bdd6;--accent:#6ea8ff;--accent2:#2fd8ef;--border:#354062;--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
@@ -20,7 +19,18 @@ section{padding:84px 0}
 h2{font-size:2rem;margin-bottom:8px}
 h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin-top:10px}
 .sub{color:var(--muted);margin:14px 0 34px}
-nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+
+#home{background:linear-gradient(160deg,#1f2640,#1b2032)}
+#about{background:linear-gradient(160deg,#1e2747,#1a2034)}
+#education{background:linear-gradient(160deg,#1d2e42,#18243a)}
+#skills{background:linear-gradient(160deg,#2a2146,#211b3a)}
+#projects{background:linear-gradient(160deg,#1b3038,#162630)}
+#app{background:linear-gradient(160deg,#33214a,#271a3b)}
+#gallery{background:linear-gradient(160deg,#1f3236,#18282c)}
+#connect{background:linear-gradient(160deg,#2b2f48,#21253a)}
+footer{background:#161b2c}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(27,32,50,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
 .logo{font-family:"Space Grotesk";font-weight:700;font-size:1.2rem}
 .logo span{color:var(--accent)}
@@ -129,10 +139,10 @@ footer{border-top:1px solid var(--border);padding:28px 0;text-align:center;color
   <div class="grid g2">
     <div class="card">
       <h3 style="margin-bottom:16px">Technical Proficiency</h3>
-      <div class="bar"><div><span>HTML and CSS</span><span>8\55%</span></div><div class="track"><div class="fill" style="width:55%"></div></div></div>
-      <div class="bar"><div><span>JavaScript</span><span>40%</span></div><div class="track"><div class="fill" style="width:40%"></div></div></div>
+      <div class="bar"><div><span>HTML and CSS</span><span>85%</span></div><div class="track"><div class="fill" style="width:85%"></div></div></div>
+      <div class="bar"><div><span>JavaScript</span><span>70%</span></div><div class="track"><div class="fill" style="width:70%"></div></div></div>
       <div class="bar"><div><span>Python</span><span>75%</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div>
-      <div class="bar"><div><span>Git and GitHub</span><span>40%</span></div><div class="track"><div class="fill" style="width:40%"></div></div></div>
+      <div class="bar"><div><span>Git and GitHub</span><span>80%</span></div><div class="track"><div class="fill" style="width:80%"></div></div></div>
     </div>
     <div class="card">
       <h3 style="margin-bottom:16px">Tools and Soft Skills</h3>
